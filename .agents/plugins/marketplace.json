@@ -1,0 +1,9 @@
+{
+  "name": "prune-anything",
+  "plugins": [
+    {
+      "name": "prune-anything",
+      "source": { "source": "local", "path": "./" }
+    }
+  ]
+}
