@@ -6,6 +6,16 @@ assert on implementation details, or pass even when the behavior breaks.
 
 ## Install
 
+In Codex CLI, register the Git marketplace and install the plugin for your user:
+
+```sh
+codex plugin marketplace add incipienstation/prune-anything --ref main
+codex plugin add prune-anything@prune-anything
+```
+
+Codex checks the tracked branch during startup and refreshes the installed plugin
+when the marketplace changes.
+
 In GitHub Copilot CLI, run:
 
 ```sh

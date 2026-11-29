@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "prune-anything",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Review and prune tests that guard no behavior.",
   "repository": "https://github.com/incipienstation/prune-anything",
   "license": "MIT"
